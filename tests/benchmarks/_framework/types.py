@@ -18,8 +18,8 @@ Module organization (split from the original monolithic ``adapters.py``):
 existing ``from tests.benchmarks._framework.adapters import ...`` callers
 keep working.
 
-This module deliberately has zero ``app.*`` imports — the framework is
-independent of opensre internals. Adapters bridge to opensre.
+This module deliberately has no imports from product packages such as
+``core/``, ``tools/``, or ``surfaces/``. Adapters bridge to OpenSRE internals.
 """
 
 from __future__ import annotations
